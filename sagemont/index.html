@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visit Sagemont Congregation: Sundays 9:30 am, Wednesdays 7:00 pm</title>
-<meta name="description" content="Meetings are free and open to everyone. Sundays at 9:30 am and Wednesdays at 7:00 pm, 3205 Yost Blvd, Houston, TX.">
+<title>Visit Sagemont Congregation, 3205 Yost Blvd, Pearland</title>
+<meta name="description" content="Meetings are free and open to everyone. 3205 Yost Blvd, Pearland, TX. Call 281-799-4972 with questions.">
 <style>
   :root{
     --navy:#1B2B44;
@@ -64,6 +64,15 @@
   .place .btn{background:var(--navy);color:var(--white);border-color:var(--navy)}
   .place .btn:hover{background:var(--navy-deep);border-color:var(--navy-deep)}
 
+  .open .change{margin:clamp(1.5rem,4vw,2.25rem) 0 0;color:var(--mist);font-weight:700;max-width:44ch}
+  .open .change[hidden]{display:none}
+  .open .change + .where{margin-top:1rem}
+  .contact{background:var(--white)}
+  .phones{margin:0 0 .75rem;font-size:clamp(2rem,6vw,3.6rem);font-weight:700;line-height:1.05;letter-spacing:-.02em}
+  .phones.small{font-size:clamp(1.4rem,3.4vw,2rem)}
+  .phones a{text-decoration:none}
+  .phones a:hover{text-decoration:underline}
+  .phone-note{display:block;margin-top:.25rem;font-size:1.0625rem;font-weight:400;letter-spacing:0;color:var(--slate)}
   .learn{background:var(--mist)}
   .learn a{font-weight:700}
 
@@ -87,15 +96,16 @@
 
 <header class="open">
   <div class="wrap">
-    <p class="who">Sagemont Congregation of Jehovah’s Witnesses, Houston</p>
+    <p class="who">Sagemont Congregation of Jehovah’s Witnesses</p>
     <h1 class="times">
       <span class="day">Sunday</span>
-      <span>9:30 am</span>
+      <span class="sun-time">3:30 pm</span>
       <span class="day gap">Wednesday</span>
-      <span>7:00 pm</span>
+      <span class="wed-time">7:30 pm</span>
     </h1>
-    <p class="where">3205 Yost Blvd, Houston, TX. Free to attend. Everyone is welcome.</p>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Houston+TX">Get directions</a>
+    <p class="change" id="change">New times start January 1: Sunday 9:30 am and Wednesday 7:00 pm.</p>
+    <p class="where">3205 Yost Blvd, Pearland, TX. Free to attend. Everyone is welcome.</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Pearland+TX+77581">Get directions</a>
     <a class="alt" href="#first-visit">What to expect</a>
   </div>
 </header>
@@ -106,12 +116,12 @@
       <h2 id="meetings-h">Two meetings a week, both built around the Bible</h2>
       <div class="meetings">
         <article class="meeting">
-          <p class="when">Sunday, 9:30 am</p>
+          <p class="when">Sunday, <span class="sun-time">3:30 pm</span></p>
           <p class="what">Bible talk and Bible study</p>
           <p>A speaker gives a talk on a Bible subject. After that, the audience studies a Bible-based article together. Songs open and close the meeting.</p>
         </article>
         <article class="meeting">
-          <p class="when">Wednesday, 7:00 pm</p>
+          <p class="when">Wednesday, <span class="wed-time">7:30 pm</span></p>
           <p class="what">Bible reading and practical training</p>
           <p>Short talks, a Bible reading, and demonstrations of how to talk about the Bible with others.</p>
         </article>
@@ -140,8 +150,22 @@
   <section class="place" aria-labelledby="place-h">
     <div class="wrap">
       <h2 id="place-h">Find the Kingdom Hall</h2>
-      <p class="addr">3205 Yost Blvd<br>Houston, TX</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Houston+TX">Open in Maps</a>
+      <p class="addr">3205 Yost Blvd<br>Pearland, TX 77581</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Pearland+TX+77581">Open in Maps</a>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Call with a question before you come</h2>
+      <p class="phones">
+        <a href="tel:+12817994972">281-799-4972</a>
+        <span class="phone-note">Public contact line</span>
+      </p>
+      <p class="phones small">
+        <a href="tel:+12814851018">281-485-1018</a>
+        <span class="phone-note">Phone at the Kingdom Hall</span>
+      </p>
     </div>
   </section>
 
@@ -155,10 +179,19 @@
 
 <footer>
   <div class="wrap">
-    <p>Sunday 9:30 am and Wednesday 7:00 pm at 3205 Yost Blvd, Houston, TX.</p>
+    <p>Sunday <span class="sun-time">3:30 pm</span> and Wednesday <span class="wed-time">7:30 pm</span> at 3205 Yost Blvd, Pearland, TX 77581.</p>
     <p>This is a local congregation page. It is not the official site of Jehovah’s Witnesses, which is jw.org.</p>
   </div>
 </footer>
 
+<script>
+  // Times switch on January 1, 2027 (visitor's local date). Without JavaScript the page shows the current times and the change notice.
+  (function () {
+    if (new Date() < new Date(2027, 0, 1)) return;
+    document.querySelectorAll('.sun-time').forEach(function (e) { e.textContent = '9:30 am'; });
+    document.querySelectorAll('.wed-time').forEach(function (e) { e.textContent = '7:00 pm'; });
+    document.getElementById('change').hidden = true;
+  })();
+</script>
 </body>
 </html>
