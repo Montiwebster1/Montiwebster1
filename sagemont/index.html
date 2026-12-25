@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit Sagemont Congregation: Sundays 9:30 am, Wednesdays 7:00 pm</title>
+<meta name="description" content="Meetings are free and open to everyone. Sundays at 9:30 am and Wednesdays at 7:00 pm, 3205 Yost Blvd, Houston, TX.">
+<style>
+  :root{
+    --navy:#1B2B44;
+    --navy-deep:#13203A;
+    --slate:#56677D;
+    --mist:#DDE4EC;
+    --paper:#F6F8FA;
+    --white:#FFFFFF;
+    --measure:62ch;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:Calibri,"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    font-size:1.125rem;
+    line-height:1.55;
+    color:var(--navy);
+    background:var(--paper);
+  }
+  a{color:inherit}
+  :focus-visible{outline:3px solid #7FB0FF;outline-offset:3px;border-radius:2px}
+  .wrap{width:min(1120px,100% - 3rem);margin-inline:auto}
+
+  /* Opening */
+  .open{background:var(--navy);color:var(--white);padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(3rem,8vw,6rem)}
+  .open .who{margin:0 0 clamp(2.5rem,8vw,5rem);color:var(--mist);font-size:1.05rem}
+  .times{margin:0;font-weight:700;line-height:.95;letter-spacing:-.03em;font-size:clamp(3rem,11.5vw,9rem)}
+  .times span{display:block}
+  .times .day{color:var(--mist);font-weight:400}
+  .times .gap{margin-top:.18em}
+  .open .where{margin:clamp(2rem,5vw,3.25rem) 0 1.75rem;font-size:1.25rem;max-width:36ch}
+  .btn{
+    display:inline-block;padding:.85rem 1.5rem;background:var(--white);color:var(--navy);
+    font-weight:700;text-decoration:none;border-radius:4px;border:2px solid var(--white);
+  }
+  .btn:hover{background:var(--mist);border-color:var(--mist)}
+  .open .alt{margin-left:1.25rem;color:var(--mist)}
+
+  /* Sections */
+  section{padding:clamp(3rem,7vw,5.5rem) 0}
+  h2{margin:0 0 1rem;font-size:clamp(1.6rem,3.6vw,2.4rem);line-height:1.15;letter-spacing:-.01em;max-width:24ch}
+  p{margin:0 0 1rem;max-width:var(--measure)}
+
+  .meetings{display:grid;grid-template-columns:1fr 1fr;gap:0}
+  .meeting{padding:clamp(1.5rem,4vw,3rem) clamp(1.25rem,3vw,2.5rem) clamp(1.5rem,4vw,3rem) 0}
+  .meeting + .meeting{border-left:2px solid var(--mist);padding-left:clamp(1.25rem,3vw,2.5rem);padding-right:0}
+  .meeting .when{margin:0 0 .5rem;font-size:clamp(2rem,4.6vw,3.4rem);font-weight:700;line-height:1;letter-spacing:-.02em}
+  .meeting .what{margin:0 0 1rem;color:var(--slate);font-weight:700}
+
+  .visit{background:var(--white)}
+  .visit dl{margin:2rem 0 0;display:grid;grid-template-columns:minmax(12rem,1fr) 2fr;gap:0 3rem;max-width:56rem}
+  .visit dt{font-weight:700;padding:1.1rem 0;border-top:2px solid var(--mist)}
+  .visit dd{margin:0;padding:1.1rem 0;border-top:2px solid var(--mist);max-width:50ch}
+
+  .place .addr{font-size:clamp(1.8rem,5vw,3.6rem);font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0 0 1.5rem}
+  .place .btn{background:var(--navy);color:var(--white);border-color:var(--navy)}
+  .place .btn:hover{background:var(--navy-deep);border-color:var(--navy-deep)}
+
+  .learn{background:var(--mist)}
+  .learn a{font-weight:700}
+
+  footer{background:var(--navy-deep);color:var(--mist);padding:2rem 0;font-size:1rem}
+  footer p{max-width:70ch;margin:0 0 .5rem}
+
+  @media (max-width:720px){
+    body{font-size:1.0625rem}
+    .meetings{grid-template-columns:1fr}
+    .meeting{padding-right:0}
+    .meeting + .meeting{border-left:0;border-top:2px solid var(--mist);padding-left:0}
+    .visit dl{grid-template-columns:1fr}
+    .visit dt{padding-bottom:.25rem}
+    .visit dd{border-top:0;padding-top:0}
+    .open .alt{display:block;margin:1.25rem 0 0}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="open">
+  <div class="wrap">
+    <p class="who">Sagemont Congregation of Jehovah’s Witnesses, Houston</p>
+    <h1 class="times">
+      <span class="day">Sunday</span>
+      <span>9:30 am</span>
+      <span class="day gap">Wednesday</span>
+      <span>7:00 pm</span>
+    </h1>
+    <p class="where">3205 Yost Blvd, Houston, TX. Free to attend. Everyone is welcome.</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Houston+TX">Get directions</a>
+    <a class="alt" href="#first-visit">What to expect</a>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="meetings-h">
+    <div class="wrap">
+      <h2 id="meetings-h">Two meetings a week, both built around the Bible</h2>
+      <div class="meetings">
+        <article class="meeting">
+          <p class="when">Sunday, 9:30 am</p>
+          <p class="what">Bible talk and Bible study</p>
+          <p>A speaker gives a talk on a Bible subject. After that, the audience studies a Bible-based article together. Songs open and close the meeting.</p>
+        </article>
+        <article class="meeting">
+          <p class="when">Wednesday, 7:00 pm</p>
+          <p class="what">Bible reading and practical training</p>
+          <p>Short talks, a Bible reading, and demonstrations of how to talk about the Bible with others.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="first-visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Your first visit takes no planning</h2>
+      <dl>
+        <dt>Do I need to sign up?</dt>
+        <dd>No. Walk in and take any open seat.</dd>
+        <dt>Does it cost anything?</dt>
+        <dd>No. Nobody passes a collection plate.</dd>
+        <dt>What should I wear?</dt>
+        <dd>Wear what you would wear to a nice event. Most people dress neatly, and no one will mind if you don’t.</dd>
+        <dt>Can I bring my children?</dt>
+        <dd>Yes. Families sit together.</dd>
+        <dt>Will I be asked to speak or join?</dt>
+        <dd>No. You can sit, listen, and leave when it ends.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="place" aria-labelledby="place-h">
+    <div class="wrap">
+      <h2 id="place-h">Find the Kingdom Hall</h2>
+      <p class="addr">3205 Yost Blvd<br>Houston, TX</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3205+Yost+Blvd+Houston+TX">Open in Maps</a>
+    </div>
+  </section>
+
+  <section class="learn" aria-labelledby="learn-h">
+    <div class="wrap">
+      <h2 id="learn-h">Want to read first?</h2>
+      <p>Jehovah’s Witnesses publish what they teach, free, at <a href="https://www.jw.org">jw.org</a>. You can read it before you come or after.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Sunday 9:30 am and Wednesday 7:00 pm at 3205 Yost Blvd, Houston, TX.</p>
+    <p>This is a local congregation page. It is not the official site of Jehovah’s Witnesses, which is jw.org.</p>
+  </div>
+</footer>
+
+</body>
+</html>
